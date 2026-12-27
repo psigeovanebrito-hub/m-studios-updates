@@ -1,12 +1,10 @@
 {
-  "versao": "1.1.0",
+  "versao": "1.0.1",
   "data": "2026-12-27",
-  "tamanho_bytes": 163014377,
+  "tamanho_bytes": 0,
   "novidades": [
-    "Central de Produção IA no M Vídeos (acompanhar o Mzinho trabalhando, com histórico de passos e botão de cancelar).",
-    "Prévias reais de filtro na aba Filtros, iguais a um app de edição conhecido.",
-    "Correção do esquema de verificação de atualizações."
+    "Nenhuma versão disponível por aqui no momento."
   ],
-  "url_pacote": "https://github.com/psigeovanebrito-hub/m-studios-updates/releases/download/v1.1.0/MStudiosSetup.exe",
-  "sha256": "a5196c28e41261dccafbc8c9a0b3d1ed20d25811a45da7f3bd090603d40543ed"
+  "url_pacote": "https://github.com/psigeovanebrito-hub/m-studios-updates",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
 }
