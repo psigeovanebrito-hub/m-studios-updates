@@ -1,14 +1,13 @@
 {
-  "versao": "1.9.1",
+  "versao": "1.9.2",
   "data": "2026-12-29",
-  "tamanho_bytes": 34251544,
+  "tamanho_bytes": 34256290,
   "novidades": [
-    "Pente fino: mais de 7 mil cliques de teste em M Music, MPhotos, M Editing e M Creations",
-    "MPhotos: os botões da tela IA / Mzinho (remover fundo, pessoas, ampliar, restaurar) voltaram a funcionar",
-    "MPhotos e M Editing: um trabalho pausado não segura mais os outros da fila",
-    "M Music: música cantada na sua GPU alugada, narração em outros idiomas e custo por tipo",
-    "O Mzinho aparece inteiro ao trocar de programa"
+    "M Music: botão Painel em todas as telas para voltar às ferramentas, e Clonagem de Voz no topo do menu",
+    "M Creations: nova tela de Início com os oito atalhos e os projetos recentes",
+    "M Creations: Gerar imagem, vídeo e continuação já abrem montados, sem tela vazia",
+    "Personagens: ficha inteira na tela, com os oito ângulos, e Clonagem com os sete passos à vista"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.1.msu",
-  "sha256": "12e4d9215e96d0f9c1d8cb48d280009db79f121b38ec5fdde7f381897ab39796"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.2.msu",
+  "sha256": "6e30c79a73ec5b6a666d0ad512eba6d9f9e2754b0ee3c148168986bffde7ff67"
 }
