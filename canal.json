@@ -1,13 +1,13 @@
 {
-  "versao": "2.0.0",
+  "versao": "2.1.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 60285051,
+  "tamanho_bytes": 81865746,
   "novidades": [
-    "Tela nova no M Creations: Flow, Vids e Muse",
-    "Extensão do navegador que leva o pedido e a foto para o site e traz o vídeo para a cena",
-    "Créditos do Flow, do Vids e do Muse aparecem no programa",
-    "Geração automática com o Muse, da Meta, usando a sua chave"
+    "Área de Efeitos nova no M Editing, com demonstração em movimento dos 110 efeitos",
+    "Compare com o original, ajuste a intensidade e teste no seu próprio vídeo antes de aplicar",
+    "Com o vídeo parado, os efeitos animados agora aparecem no instante certo",
+    "Logo nova do M Studios"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.0.0.msu",
-  "sha256": "6aed6f5f78387bdf1d476cd2dba7a044714ca4e8e3115d637bfe7fb3488a106e"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.1.0.msu",
+  "sha256": "bff3d66322c90e19c3b765879511dd1477bd4823d0364538cae916fa7b1efcb0"
 }
