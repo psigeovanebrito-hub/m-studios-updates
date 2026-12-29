@@ -1,12 +1,14 @@
 {
-  "versao": "1.4.2",
-  "data": "2026-12-28",
-  "tamanho_bytes": 33104963,
+  "versao": "1.5.0",
+  "data": "2026-12-29",
+  "tamanho_bytes": 33604058,
   "novidades": [
-    "MCreation agora se chama M Editing, com a nova logo no menu, na tela inicial, no cabeçalho e na abertura",
-    "Caixa do nome do projeto no cabeçalho corrigida",
-    "O Mzinho entende o nome novo e o antigo"
+    "M Music novo: clonagem de voz, criação de voz por descrição, narração, trilhas, editor em várias faixas, separação de instrumentos, biblioteca e projetos",
+    "Dublagem com a mesma voz: em vídeos no M Editing e em áudios no M Music",
+    "Fale com o Mzinho pelo microfone sem internet, nos três programas",
+    "M Editing obedece a mais de 50 pedidos por voz ou texto na hora",
+    "Corrigido: exportar com vibração negativa dava erro"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.4.2.msu",
-  "sha256": "3086460df670007ff7ef29fade663343950ea7fda3d4da9c3d227f7b8a397c48"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.5.0.msu",
+  "sha256": "53c66f4dc10c1dffc8f2e550dffe87e2fbcffffc7e29d030575669bbc49b03c3"
 }
