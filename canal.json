@@ -1,15 +1,14 @@
 {
-  "versao": "1.7.0",
+  "versao": "1.8.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 34158197,
+  "tamanho_bytes": 34189096,
   "novidades": [
-    "MPhotos: escreva o que quer divulgar e receba a arte pronta, com cada elemento editável",
-    "Crie imagens e pessoas, ou transforme a sua foto trocando roupa, cenário e luz",
-    "Solte objetos e pessoas da foto: o fundo é reconstruído",
-    "Troque o texto que já está numa imagem",
-    "Peça ao Mzinho: título maior, botão dourado, preço em destaque",
-    "Letras e formas novas, conferência da arte e arquivo editável .mphotos"
+    "Personagens e Elenco: crie uma vez e use em todos os projetos, sempre igual",
+    "Ficha completa com roupas, jeito de ser, oito ângulos de foto e voz do M Music",
+    "Elenco do projeto com papéis, relações e cópia congelada: mudar a ficha não muda cena aprovada",
+    "Em cada cena: roupa, posição, quem entra no meio e com quem está cada objeto",
+    "O Mzinho reconhece os seus personagens pelo nome e reaproveita nos roteiros"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.7.0.msu",
-  "sha256": "f7d19719657152fa993a18545e423c0aa9afeda95521b76e6ba691cbde756dac"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.8.0.msu",
+  "sha256": "55a25163fdff52f266dcdd44864bd7736b011fc076a87af12e0fb8714cda4403"
 }
