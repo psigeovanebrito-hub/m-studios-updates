@@ -1,13 +1,11 @@
 {
-  "versao": "1.4.0",
+  "versao": "1.4.1",
   "data": "2026-12-28",
-  "tamanho_bytes": 32782962,
+  "tamanho_bytes": 32789694,
   "novidades": [
-    "MPhotos novo: editor profissional de fotos com biblioteca, lote, camadas, máscaras, presets e histórico",
-    "Sincronização Inteligente: o mesmo estilo em todas as fotos, com a luz de cada uma compensada",
-    "Remover objetos, pessoas e fundo, aumentar resolução e recuperar fotos antigas sem internet",
-    "Mzinho edita as fotos por comando"
+    "MPhotos: marca d'água em PNG ou texto, arraste para o lugar, ajuste de 0 a 100 e coloque em todas as fotos de uma vez",
+    "MPhotos: mais 39 filtros, incluindo os inteligentes que mexem só no céu ou só na pessoa"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.4.0.msu",
-  "sha256": "7b106445ce5ed24450eb6428b0f2ac68f7093605e5380c372232adddca03a3f6"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.4.1.msu",
+  "sha256": "a9b2dd9a8b31ae2c6974cc9c8c4018499e12d8cc963dd5704a8ac77aa7507c97"
 }
