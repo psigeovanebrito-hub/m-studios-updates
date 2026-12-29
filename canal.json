@@ -1,13 +1,11 @@
 {
-  "versao": "1.9.3",
+  "versao": "1.9.4",
   "data": "2026-12-29",
-  "tamanho_bytes": 34267454,
+  "tamanho_bytes": 34270751,
   "novidades": [
-    "O programa mede o computador e gera nele tudo o que couber, grátis",
-    "Quando o computador não dá conta, um aviso pede para adicionar uma placa de vídeo na nuvem: SaladCloud, Vast.ai, RunPod ou outro fornecedor",
-    "Placa alugada agora também cria imagens no M Creations e no MPhotos",
-    "Google e ElevenLabs deixaram de ser pedidos"
+    "Download dos motores: se a internet cair, continua de onde parou em vez de recomeçar",
+    "Download mostra o motivo verdadeiro quando algo dá errado e pode ser pausado"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.3.msu",
-  "sha256": "7661fac2e305d3ce238032c79f7ab69568a4221dc46a465de5681ab87a3f9eeb"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.4.msu",
+  "sha256": "dcf27c4470148f4b2b0f31ce44309f338f5432791cb16d147750bbd988a37026"
 }
