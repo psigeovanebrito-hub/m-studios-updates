@@ -1,15 +1,11 @@
 {
-  "versao": "1.3.5",
+  "versao": "1.3.6",
   "data": "2026-12-28",
-  "tamanho_bytes": 3054062,
+  "tamanho_bytes": 3056723,
   "novidades": [
-    "Exportação: vídeo curto não falha mais por falta de memória",
-    "Um botão só de Exportar, com andamento e a pasta onde o vídeo fica salvo",
-    "Transição: arraste a borda na faixa para mudar o tempo",
-    "Botão direito na linha do tempo com todas as opções",
-    "Alinhar o áudio do gravador com o da câmera",
-    "Botões de virar a imagem com o desenho certo"
+    "Escolher a pasta onde salvar o vídeo agora abre dentro do programa",
+    "Dá para criar pasta nova ali mesmo"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.3.5.msu",
-  "sha256": "77f0acc70bbbaa22e3ab5e774c124e2b299ec4244a2a888502d97727977012dd"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.3.6.msu",
+  "sha256": "ffa99c7d512fe453067f4f660a036b7a4dc3948efc085d0a528467268c4830ec"
 }
