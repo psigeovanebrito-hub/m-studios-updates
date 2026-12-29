@@ -1,15 +1,15 @@
 {
-  "versao": "1.6.0",
+  "versao": "1.7.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 34109664,
+  "tamanho_bytes": 34158197,
   "novidades": [
-    "M Creations no lugar do Estúdio: crie imagens e vídeos com IA, com o mesmo personagem em todas as cenas",
-    "Continue o vídeo a partir do último quadro, ou escolha o quadro que quiser",
-    "Mande as cenas aprovadas para a Mídia do M Editing",
-    "O Mzinho monta o vídeo sozinho, na ordem do roteiro, com narração, legendas e trilha",
-    "Limites de gasto e confirmação antes de qualquer geração paga",
-    "Chaves guardadas no cofre do Windows"
+    "MPhotos: escreva o que quer divulgar e receba a arte pronta, com cada elemento editável",
+    "Crie imagens e pessoas, ou transforme a sua foto trocando roupa, cenário e luz",
+    "Solte objetos e pessoas da foto: o fundo é reconstruído",
+    "Troque o texto que já está numa imagem",
+    "Peça ao Mzinho: título maior, botão dourado, preço em destaque",
+    "Letras e formas novas, conferência da arte e arquivo editável .mphotos"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.6.0.msu",
-  "sha256": "22c67cf8d47962246af2a988767713abb00e856788dfb133edb984ace0a0367d"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.7.0.msu",
+  "sha256": "f7d19719657152fa993a18545e423c0aa9afeda95521b76e6ba691cbde756dac"
 }
