@@ -1,14 +1,15 @@
 {
-  "versao": "1.5.0",
+  "versao": "1.6.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 33604058,
+  "tamanho_bytes": 34109664,
   "novidades": [
-    "M Music novo: clonagem de voz, criação de voz por descrição, narração, trilhas, editor em várias faixas, separação de instrumentos, biblioteca e projetos",
-    "Dublagem com a mesma voz: em vídeos no M Editing e em áudios no M Music",
-    "Fale com o Mzinho pelo microfone sem internet, nos três programas",
-    "M Editing obedece a mais de 50 pedidos por voz ou texto na hora",
-    "Corrigido: exportar com vibração negativa dava erro"
+    "M Creations no lugar do Estúdio: crie imagens e vídeos com IA, com o mesmo personagem em todas as cenas",
+    "Continue o vídeo a partir do último quadro, ou escolha o quadro que quiser",
+    "Mande as cenas aprovadas para a Mídia do M Editing",
+    "O Mzinho monta o vídeo sozinho, na ordem do roteiro, com narração, legendas e trilha",
+    "Limites de gasto e confirmação antes de qualquer geração paga",
+    "Chaves guardadas no cofre do Windows"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.5.0.msu",
-  "sha256": "53c66f4dc10c1dffc8f2e550dffe87e2fbcffffc7e29d030575669bbc49b03c3"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.6.0.msu",
+  "sha256": "22c67cf8d47962246af2a988767713abb00e856788dfb133edb984ace0a0367d"
 }
