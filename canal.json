@@ -1,11 +1,11 @@
 {
-  "versao": "1.9.4",
+  "versao": "1.9.5",
   "data": "2026-12-29",
-  "tamanho_bytes": 34270751,
+  "tamanho_bytes": 42047816,
   "novidades": [
-    "Download dos motores: se a internet cair, continua de onde parou em vez de recomeçar",
-    "Download mostra o motivo verdadeiro quando algo dá errado e pode ser pausado"
+    "M Editing: as 110 transições com fotos de cinema e demonstração ao passar o mouse, feita pelo próprio efeito",
+    "Transição nova ganha a miniatura sozinha, no mesmo padrão"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.4.msu",
-  "sha256": "dcf27c4470148f4b2b0f31ce44309f338f5432791cb16d147750bbd988a37026"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.5.msu",
+  "sha256": "7d54e13865ef91619066fedc27ef1d82347cb2b368833bd3320e9ea56e688a0e"
 }
