@@ -1,14 +1,15 @@
 {
-  "versao": "1.8.0",
+  "versao": "1.9.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 34189096,
+  "tamanho_bytes": 34246543,
   "novidades": [
-    "Personagens e Elenco: crie uma vez e use em todos os projetos, sempre igual",
-    "Ficha completa com roupas, jeito de ser, oito ângulos de foto e voz do M Music",
-    "Elenco do projeto com papéis, relações e cópia congelada: mudar a ficha não muda cena aprovada",
-    "Em cada cena: roupa, posição, quem entra no meio e com quem está cada objeto",
-    "O Mzinho reconhece os seus personagens pelo nome e reaproveita nos roteiros"
+    "Clonagem de vídeo em sete passos: importar, mapa, De → Para, elenco, cenas, conferir e montar",
+    "O programa acha os cortes, separa as pessoas, os lugares e diz quem fala. Na dúvida, pergunta",
+    "Original e clone lado a lado, tocando juntos, com relatório de cada take",
+    "Gerar em lote com um preço só, até quatro ao mesmo tempo, com pausar e continuar",
+    "GPU alugada por hora: cole o endereço da sua máquina no Vast.ai, RunPod ou SaladCloud",
+    "Correção: excluir uma ficha da biblioteca agora funciona"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.8.0.msu",
-  "sha256": "55a25163fdff52f266dcdd44864bd7736b011fc076a87af12e0fb8714cda4403"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.0.msu",
+  "sha256": "9b4c25da4ea57b8976f5736b3f2a9c3787638e9824bb5ee03e730e78b77c07bc"
 }
