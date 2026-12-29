@@ -1,11 +1,13 @@
 {
-  "versao": "1.9.7",
+  "versao": "1.9.8",
   "data": "2026-12-29",
-  "tamanho_bytes": 60215501,
+  "tamanho_bytes": 60234424,
   "novidades": [
-    "Gerador de imagens: envie sua foto e apareça na imagem, com o mesmo rosto e corpo (pelo Google)",
-    "Foto de celular deitada agora é endireitada antes de ir para a IA"
+    "Central de Motores: veja o que está ligado na nuvem, quanto custa e desligue por aqui",
+    "Máquina do Vast.ai e do RunPod sem movimento desliga sozinha",
+    "Teto do mês com aviso em 50% e 80%",
+    "Corrigido: o M Music voltou a abrir"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.7.msu",
-  "sha256": "6500b84405e1aac4cbc55e86b829a5a98cc669d21076f56c1ae5932b77d5deff"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.8.msu",
+  "sha256": "3c6a3f3b9b5d35b195421839054779259c2aeaff045c19179bd48e35e4ceae5e"
 }
