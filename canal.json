@@ -1,13 +1,13 @@
 {
-  "versao": "2.1.0",
+  "versao": "2.2.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 81865746,
+  "tamanho_bytes": 81935674,
   "novidades": [
-    "Área de Efeitos nova no M Editing, com demonstração em movimento dos 110 efeitos",
-    "Compare com o original, ajuste a intensidade e teste no seu próprio vídeo antes de aplicar",
-    "Com o vídeo parado, os efeitos animados agora aparecem no instante certo",
-    "Logo nova do M Studios"
+    "M Creations: navegador do M Studios para o Flow, o Vids e o Muse, com a extensão e a marca do programa",
+    "Até 6 contas, com os créditos de cada uma",
+    "Botão para baixar a extensão pronta, sem código para colar",
+    "M Editing: os botões do navegador não aparecem mais em cima da demonstração do efeito"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.1.0.msu",
-  "sha256": "bff3d66322c90e19c3b765879511dd1477bd4823d0364538cae916fa7b1efcb0"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.2.0.msu",
+  "sha256": "8c75d7e17ec78afafc089aa9470e490381ef01a732e5153e4c2e57267c8ff473"
 }
