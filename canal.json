@@ -1,14 +1,13 @@
 {
-  "versao": "1.3.8",
+  "versao": "1.4.0",
   "data": "2026-12-28",
-  "tamanho_bytes": 3532767,
+  "tamanho_bytes": 32782962,
   "novidades": [
-    "Visual novo em todas as telas, com indicadores do computador em tempo real",
-    "Projetos recentes mostram a imagem de cada projeto",
-    "MCreation com a logo nova",
-    "Prévia do MCreation igual ao vídeo exportado: cores, corte, vinheta e curvas",
-    "Mesclagem e tirar ruído consertados"
+    "MPhotos novo: editor profissional de fotos com biblioteca, lote, camadas, máscaras, presets e histórico",
+    "Sincronização Inteligente: o mesmo estilo em todas as fotos, com a luz de cada uma compensada",
+    "Remover objetos, pessoas e fundo, aumentar resolução e recuperar fotos antigas sem internet",
+    "Mzinho edita as fotos por comando"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.3.8.msu",
-  "sha256": "cceb2c4cbcbbaf95978e0806dfd359fafdc61e267aa423065cf7cdc89ae60882"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.4.0.msu",
+  "sha256": "7b106445ce5ed24450eb6428b0f2ac68f7093605e5380c372232adddca03a3f6"
 }
