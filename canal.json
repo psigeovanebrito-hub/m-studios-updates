@@ -1,15 +1,14 @@
 {
-  "versao": "1.9.0",
+  "versao": "1.9.1",
   "data": "2026-12-29",
-  "tamanho_bytes": 34246543,
+  "tamanho_bytes": 34251544,
   "novidades": [
-    "Clonagem de vídeo em sete passos: importar, mapa, De → Para, elenco, cenas, conferir e montar",
-    "O programa acha os cortes, separa as pessoas, os lugares e diz quem fala. Na dúvida, pergunta",
-    "Original e clone lado a lado, tocando juntos, com relatório de cada take",
-    "Gerar em lote com um preço só, até quatro ao mesmo tempo, com pausar e continuar",
-    "GPU alugada por hora: cole o endereço da sua máquina no Vast.ai, RunPod ou SaladCloud",
-    "Correção: excluir uma ficha da biblioteca agora funciona"
+    "Pente fino: mais de 7 mil cliques de teste em M Music, MPhotos, M Editing e M Creations",
+    "MPhotos: os botões da tela IA / Mzinho (remover fundo, pessoas, ampliar, restaurar) voltaram a funcionar",
+    "MPhotos e M Editing: um trabalho pausado não segura mais os outros da fila",
+    "M Music: música cantada na sua GPU alugada, narração em outros idiomas e custo por tipo",
+    "O Mzinho aparece inteiro ao trocar de programa"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.0.msu",
-  "sha256": "9b4c25da4ea57b8976f5736b3f2a9c3787638e9824bb5ee03e730e78b77c07bc"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.1.msu",
+  "sha256": "12e4d9215e96d0f9c1d8cb48d280009db79f121b38ec5fdde7f381897ab39796"
 }
