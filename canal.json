@@ -1,11 +1,12 @@
 {
-  "versao": "1.4.1",
+  "versao": "1.4.2",
   "data": "2026-12-28",
-  "tamanho_bytes": 32789694,
+  "tamanho_bytes": 33104963,
   "novidades": [
-    "MPhotos: marca d'água em PNG ou texto, arraste para o lugar, ajuste de 0 a 100 e coloque em todas as fotos de uma vez",
-    "MPhotos: mais 39 filtros, incluindo os inteligentes que mexem só no céu ou só na pessoa"
+    "MCreation agora se chama M Editing, com a nova logo no menu, na tela inicial, no cabeçalho e na abertura",
+    "Caixa do nome do projeto no cabeçalho corrigida",
+    "O Mzinho entende o nome novo e o antigo"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.4.1.msu",
-  "sha256": "a9b2dd9a8b31ae2c6974cc9c8c4018499e12d8cc963dd5704a8ac77aa7507c97"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.4.2.msu",
+  "sha256": "3086460df670007ff7ef29fade663343950ea7fda3d4da9c3d227f7b8a397c48"
 }
