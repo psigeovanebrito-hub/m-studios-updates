@@ -1,13 +1,12 @@
 {
-  "versao": "1.9.8",
+  "versao": "1.9.9",
   "data": "2026-12-29",
-  "tamanho_bytes": 60234424,
+  "tamanho_bytes": 60238664,
   "novidades": [
-    "Central de Motores: veja o que está ligado na nuvem, quanto custa e desligue por aqui",
-    "Máquina do Vast.ai e do RunPod sem movimento desliga sozinha",
-    "Teto do mês com aviso em 50% e 80%",
-    "Corrigido: o M Music voltou a abrir"
+    "Google grátis: gere no Gemini ou no Flow e a imagem entra sozinha no programa",
+    "Google aqui dentro: opção visível no M Creations, no MPhotos e na capa do vídeo",
+    "Ao pedir uma imagem, você escolhe onde gerar"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.8.msu",
-  "sha256": "3c6a3f3b9b5d35b195421839054779259c2aeaff045c19179bd48e35e4ceae5e"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.9.msu",
+  "sha256": "b1291d6d835373b7419f16047e032d4f91b388fec52737a20fb91e5da717d2a1"
 }
