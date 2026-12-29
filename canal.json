@@ -1,13 +1,11 @@
 {
-  "versao": "1.9.6",
+  "versao": "1.9.7",
   "data": "2026-12-29",
-  "tamanho_bytes": 60213104,
+  "tamanho_bytes": 60215501,
   "novidades": [
-    "106 legendas com foto e frase próprias, prévia grande do modelo escolhido",
-    "301 filtros com arte própria, antes e depois, e arte automática para LUT importado",
-    "Imagem neste computador: mostra a etapa, o tempo e tem o modo Rápido",
-    "Baixar o motor de imagem pelo navegador, se o download não terminar"
+    "Gerador de imagens: envie sua foto e apareça na imagem, com o mesmo rosto e corpo (pelo Google)",
+    "Foto de celular deitada agora é endireitada antes de ir para a IA"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.6.msu",
-  "sha256": "e3825e3913839d269a0938292e31ecb88b357490531b3e939bcba67fe96a9dcf"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.7.msu",
+  "sha256": "6500b84405e1aac4cbc55e86b829a5a98cc669d21076f56c1ae5932b77d5deff"
 }
