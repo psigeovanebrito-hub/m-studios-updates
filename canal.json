@@ -1,11 +1,13 @@
 {
-  "versao": "1.9.5",
+  "versao": "1.9.6",
   "data": "2026-12-29",
-  "tamanho_bytes": 42047816,
+  "tamanho_bytes": 60213104,
   "novidades": [
-    "M Editing: as 110 transições com fotos de cinema e demonstração ao passar o mouse, feita pelo próprio efeito",
-    "Transição nova ganha a miniatura sozinha, no mesmo padrão"
+    "106 legendas com foto e frase próprias, prévia grande do modelo escolhido",
+    "301 filtros com arte própria, antes e depois, e arte automática para LUT importado",
+    "Imagem neste computador: mostra a etapa, o tempo e tem o modo Rápido",
+    "Baixar o motor de imagem pelo navegador, se o download não terminar"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.5.msu",
-  "sha256": "7d54e13865ef91619066fedc27ef1d82347cb2b368833bd3320e9ea56e688a0e"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.6.msu",
+  "sha256": "e3825e3913839d269a0938292e31ecb88b357490531b3e939bcba67fe96a9dcf"
 }
