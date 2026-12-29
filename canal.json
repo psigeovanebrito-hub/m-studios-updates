@@ -1,13 +1,13 @@
 {
-  "versao": "1.9.2",
+  "versao": "1.9.3",
   "data": "2026-12-29",
-  "tamanho_bytes": 34256290,
+  "tamanho_bytes": 34267454,
   "novidades": [
-    "M Music: botão Painel em todas as telas para voltar às ferramentas, e Clonagem de Voz no topo do menu",
-    "M Creations: nova tela de Início com os oito atalhos e os projetos recentes",
-    "M Creations: Gerar imagem, vídeo e continuação já abrem montados, sem tela vazia",
-    "Personagens: ficha inteira na tela, com os oito ângulos, e Clonagem com os sete passos à vista"
+    "O programa mede o computador e gera nele tudo o que couber, grátis",
+    "Quando o computador não dá conta, um aviso pede para adicionar uma placa de vídeo na nuvem: SaladCloud, Vast.ai, RunPod ou outro fornecedor",
+    "Placa alugada agora também cria imagens no M Creations e no MPhotos",
+    "Google e ElevenLabs deixaram de ser pedidos"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.2.msu",
-  "sha256": "6e30c79a73ec5b6a666d0ad512eba6d9f9e2754b0ee3c148168986bffde7ff67"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.3.msu",
+  "sha256": "7661fac2e305d3ce238032c79f7ab69568a4221dc46a465de5681ab87a3f9eeb"
 }
