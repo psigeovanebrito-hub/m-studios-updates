@@ -1,10 +1,11 @@
 {
-  "versao": "2.2.1",
+  "versao": "2.2.2",
   "data": "2026-12-29",
-  "tamanho_bytes": 82548628,
+  "tamanho_bytes": 82563997,
   "novidades": [
-    "Ícone novo do M Studios na área de trabalho, na barra de tarefas e no instalador"
+    "Flow, Vids e Muse: contas em tabela e botão Baixar a extensão no topo",
+    "Logo do M Creations na extensão"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.2.1.msu",
-  "sha256": "71ca4d982a314009947418b24f23a710a19e6f61ebd80c0711836f38918b3afc"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.2.2.msu",
+  "sha256": "b7ce1f8c4e64da1597dd60fc1b89bf4249f2bbafc30bc9fefefe8ba8b48bd097"
 }
