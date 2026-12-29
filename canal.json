@@ -1,11 +1,14 @@
 {
-  "versao": "1.3.6",
+  "versao": "1.3.7",
   "data": "2026-12-28",
-  "tamanho_bytes": 3056723,
+  "tamanho_bytes": 3071296,
   "novidades": [
-    "Escolher a pasta onde salvar o vídeo agora abre dentro do programa",
-    "Dá para criar pasta nova ali mesmo"
+    "Capa do vídeo: escolha um quadro, uma foto, um modelo ou peça para a IA",
+    "Mexa no vídeo direto na tela: arraste, aumente, gire",
+    "Ctrl + rodinha do mouse aproxima e afasta a linha do tempo",
+    "Ímã funciona em todas as faixas e mostra se está ligado",
+    "Qualidade da prévia agora muda de verdade"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.3.6.msu",
-  "sha256": "ffa99c7d512fe453067f4f660a036b7a4dc3948efc085d0a528467268c4830ec"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.3.7.msu",
+  "sha256": "dcb06d643731469873ab9c1f0f2872019903fec95153d3cabca1402bd9f68876"
 }
