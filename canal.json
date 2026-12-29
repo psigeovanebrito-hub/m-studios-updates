@@ -1,12 +1,13 @@
 {
-  "versao": "1.9.9",
+  "versao": "2.0.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 60238664,
+  "tamanho_bytes": 60285051,
   "novidades": [
-    "Google grátis: gere no Gemini ou no Flow e a imagem entra sozinha no programa",
-    "Google aqui dentro: opção visível no M Creations, no MPhotos e na capa do vídeo",
-    "Ao pedir uma imagem, você escolhe onde gerar"
+    "Tela nova no M Creations: Flow, Vids e Muse",
+    "Extensão do navegador que leva o pedido e a foto para o site e traz o vídeo para a cena",
+    "Créditos do Flow, do Vids e do Muse aparecem no programa",
+    "Geração automática com o Muse, da Meta, usando a sua chave"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-1.9.9.msu",
-  "sha256": "b1291d6d835373b7419f16047e032d4f91b388fec52737a20fb91e5da717d2a1"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.0.0.msu",
+  "sha256": "6aed6f5f78387bdf1d476cd2dba7a044714ca4e8e3115d637bfe7fb3488a106e"
 }
