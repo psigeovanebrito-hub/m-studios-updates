@@ -1,13 +1,10 @@
 {
-  "versao": "2.2.0",
+  "versao": "2.2.1",
   "data": "2026-12-29",
-  "tamanho_bytes": 81935674,
+  "tamanho_bytes": 82548628,
   "novidades": [
-    "M Creations: navegador do M Studios para o Flow, o Vids e o Muse, com a extensão e a marca do programa",
-    "Até 6 contas, com os créditos de cada uma",
-    "Botão para baixar a extensão pronta, sem código para colar",
-    "M Editing: os botões do navegador não aparecem mais em cima da demonstração do efeito"
+    "Ícone novo do M Studios na área de trabalho, na barra de tarefas e no instalador"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.2.0.msu",
-  "sha256": "8c75d7e17ec78afafc089aa9470e490381ef01a732e5153e4c2e57267c8ff473"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.2.1.msu",
+  "sha256": "71ca4d982a314009947418b24f23a710a19e6f61ebd80c0711836f38918b3afc"
 }
