@@ -1,10 +1,11 @@
 {
-  "versao": "2.8.1",
+  "versao": "2.8.2",
   "data": "2026-12-30",
-  "tamanho_bytes": 91103903,
+  "tamanho_bytes": 91104867,
   "novidades": [
-    "Os créditos do VeoForge aparecem no topo do M Creations, em todas as telas, e também em Flow, Vids e Muse"
+    "Os créditos do VeoForge agora aparecem no M Creations mesmo quando o Chrome traduz a página",
+    "Robô do VeoForge ajustado para a tela do computador"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.8.1.msu",
-  "sha256": "529860765578d52d52ca9d0e4b1b1c051d98754bbdf7019d977f32cebd8d790c"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.8.2.msu",
+  "sha256": "a36ae369c2af52c13d07d7608ac1f9f17d67c5552b1c1cb95a53d425fb19945f"
 }
