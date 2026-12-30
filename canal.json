@@ -1,15 +1,11 @@
 {
-  "versao": "3.0.0",
+  "versao": "3.1.0",
   "data": "2026-12-30",
-  "tamanho_bytes": 92124266,
+  "tamanho_bytes": 92135539,
   "novidades": [
-    "O M Edit agora também é um programa separado, com página inicial própria. Continua dentro do M Studios, com os mesmos projetos",
-    "Página inicial nova do M Edit: Criar Projeto, ferramentas rápidas, modelos prontos e projetos recentes",
-    "Meus Projetos com pastas, lixeira e busca",
-    "IAs e Conexões: conectar, testar, pausar e desconectar cada IA, com o gasto do mês",
-    "Código para recuperar a senha",
-    "Duas janelas no mesmo projeto: uma não apaga o trabalho da outra"
+    "Conexões com IA: trabalhe no M Studios e no M Edit pelo Claude ou pelo ChatGPT, usando o endereço do site. Você escolhe o que a IA pode fazer",
+    "Tudo o que a IA muda fica registrado, e o que publica, gasta ou apaga mostra a prévia antes"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.0.0.msu",
-  "sha256": "423da97ce0c28efaf1345ddd6b7c7a2637b2754b37217d05fb85af5c685576f4"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.1.0.msu",
+  "sha256": "d1d8d6074a9108e57440d9ec1b995914622e5c7bf28cd63edbbaa4195a314fae"
 }
