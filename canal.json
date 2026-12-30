@@ -1,13 +1,12 @@
 {
-  "versao": "2.9.0",
+  "versao": "2.9.1",
   "data": "2026-12-30",
-  "tamanho_bytes": 91138202,
+  "tamanho_bytes": 91146864,
   "novidades": [
-    "M Sound dentro do M Edit: crie a trilha e mexa em cada instrumento numa mesa de DJ",
-    "Criador de efeitos sonoros com 36 sons, voz clonada, narração e dublagem no mesmo painel",
-    "Equalizador de arrastar, com ajustes prontos, para vídeo, voz e música",
-    "Dublagem não para mais quando a chave da IA falha e a tradução local está instalada"
+    "Exportar áudio no M Sound e no M Music: 10 formatos (MP3, WAV, M4A, FLAC, OGG e outros) com qualidade baixa, média, alta e máxima",
+    "Foto de capa gravada dentro do arquivo, com título e artista",
+    "Exporta o som do vídeo inteiro, a trilha da mesa ou cada instrumento separado"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.9.0.msu",
-  "sha256": "e947dd90920282de9a6aadaea041aefb92f371992187f6db85ca91024994f6a8"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.9.1.msu",
+  "sha256": "29496486e6dc3534f200e16fc986d99db6d4c77b3098bb6066278b598c5860be"
 }
