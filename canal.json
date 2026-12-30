@@ -1,12 +1,15 @@
 {
-  "versao": "2.9.2",
+  "versao": "3.0.0",
   "data": "2026-12-30",
-  "tamanho_bytes": 91147770,
+  "tamanho_bytes": 92124266,
   "novidades": [
-    "Áudio do WhatsApp entra direto no editor: .opus, .ogg, .amr, .aac e outros formatos de celular",
-    "Arquivo solto na linha do tempo já fica no ponto onde você soltou",
-    "Arquivo solto em qualquer lugar do M Edit é importado"
+    "O M Edit agora também é um programa separado, com página inicial própria. Continua dentro do M Studios, com os mesmos projetos",
+    "Página inicial nova do M Edit: Criar Projeto, ferramentas rápidas, modelos prontos e projetos recentes",
+    "Meus Projetos com pastas, lixeira e busca",
+    "IAs e Conexões: conectar, testar, pausar e desconectar cada IA, com o gasto do mês",
+    "Código para recuperar a senha",
+    "Duas janelas no mesmo projeto: uma não apaga o trabalho da outra"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.9.2.msu",
-  "sha256": "fab0e102a5d87882405296ce856f7a31a0391e05195ca049973d6332aa02f3bd"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.0.0.msu",
+  "sha256": "423da97ce0c28efaf1345ddd6b7c7a2637b2754b37217d05fb85af5c685576f4"
 }
