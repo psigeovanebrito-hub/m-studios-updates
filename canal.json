@@ -1,13 +1,11 @@
 {
-  "versao": "2.4.0",
+  "versao": "2.4.1",
   "data": "2026-12-29",
-  "tamanho_bytes": 89014275,
+  "tamanho_bytes": 89290721,
   "novidades": [
-    "Alugar placa de vídeo na nuvem com um clique: o programa procura, aluga no Vast.ai, prepara e avisa quando ficar pronta",
-    "Com a placa pronta, o M Creations já gera fotos e vídeos nela sozinho",
-    "Desliga e destrói a placa quando você para de gerar. Se o computador apagar, ela se destrói sozinha em 20 minutos",
-    "Você sempre vê o preço por hora e o seu saldo antes de alugar"
+    "O editor de vídeos agora se chama M Edit, com a logo nova no menu, na abertura e no cabeçalho",
+    "Seus projetos, atalhos e ferramentas continuam iguais"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.4.0.msu",
-  "sha256": "5498b6176d010d1321dcd9ab2aa6346423ba5c1d190b90e735b259cbbe6add1a"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.4.1.msu",
+  "sha256": "9b4717ba39d960257140143abd64f9c4bae87faa1d84128865cf6786f24cb26c"
 }
