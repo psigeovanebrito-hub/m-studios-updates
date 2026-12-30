@@ -1,12 +1,12 @@
 {
-  "versao": "2.7.0",
+  "versao": "2.8.0",
   "data": "2026-12-30",
-  "tamanho_bytes": 91092026,
+  "tamanho_bytes": 91103084,
   "novidades": [
-    "O MPhotos agora se chama M Art, com logo e ícone novos",
-    "Vinheta de abertura do M Art: toca ao entrar, com o programa carregando por trás. Um clique pula",
-    "Suas fotos, projetos, presets e histórico continuam iguais"
+    "Robô do VeoForge: a extensão faz tudo no site com os créditos da sua conta. Coloca texto, foto e formato, confere o preço, gera, baixa e sobe no programa",
+    "História no automático agora funciona pelo site, sem chave. A cena nova começa do último quadro da anterior",
+    "Corrigido: a chave de API do VeoForge é um saldo separado e não usa os créditos que você já tem"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.7.0.msu",
-  "sha256": "140157704b22f6559901a2fd970211d6e3fe41c0b129e230c551b0601214b265"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.8.0.msu",
+  "sha256": "09e9a5d89c0042a52c9a2e8abcde33e7c9aa8cbba03596af42deb750a04fc47b"
 }
