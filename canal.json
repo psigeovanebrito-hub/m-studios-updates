@@ -1,11 +1,13 @@
 {
-  "versao": "2.2.2",
+  "versao": "2.3.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 82563997,
+  "tamanho_bytes": 89000296,
   "novidades": [
-    "Flow, Vids e Muse: contas em tabela e botão Baixar a extensão no topo",
-    "Logo do M Creations na extensão"
+    "Capa do vídeo refeita: 52 modelos novos profissionais, além dos 13 que já existiam",
+    "A capa se reorganiza sozinha para deitado, em pé, quadrado, feed e tamanho personalizado, sem esticar o rosto",
+    "Clique em qualquer parte da capa para mover, aumentar ou girar; abas Texto, Estilo, Elementos e Formato",
+    "O Mzinho sugere 3 capas pelo assunto do vídeo, já no formato certo"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.2.2.msu",
-  "sha256": "b7ce1f8c4e64da1597dd60fc1b89bf4249f2bbafc30bc9fefefe8ba8b48bd097"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.3.0.msu",
+  "sha256": "040e1c9378639b887966a68ff48b252d79c9465de5962c6c674721dbdb64b385"
 }
