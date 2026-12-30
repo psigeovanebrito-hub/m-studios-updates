@@ -1,13 +1,12 @@
 {
-  "versao": "2.5.0",
+  "versao": "2.6.0",
   "data": "2026-12-30",
-  "tamanho_bytes": 89890172,
+  "tamanho_bytes": 89920925,
   "novidades": [
-    "Vinheta oficial na abertura do M Edit. Um clique ou tecla pula, e dá para desligar na engrenagem",
-    "Exportar: Ultra HD com IA, com Visualizar para comparar antes e depois",
-    "Exportar: HDR inteligente, taxa de bits de 5 a 100 Mbps e GIF",
-    "Tamanho estimado do arquivo e botão para cancelar a exportação"
+    "Tela nova VeoForge no M Creations: peça por texto ou voz, veja gerando e receba o resultado dentro do programa, com os créditos da sua conta",
+    "História no automático: o Mzinho escreve as cenas, monta a Bíblia, gera cada vídeo, confere um por um e refaz o que sair errado, até o limite de créditos que você autorizar",
+    "Extensão nova, agora também para o site do VeoForge"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.5.0.msu",
-  "sha256": "396f6c63f586647da82be4a96615f6ae5b80d402d3bbe5b802f915985c59ce8f"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.6.0.msu",
+  "sha256": "74dc96141c853a5ce2f42a74dab31b74915cda6a2df5f73dd99259045006e709"
 }
