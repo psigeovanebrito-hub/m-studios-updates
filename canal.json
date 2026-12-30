@@ -1,13 +1,13 @@
 {
-  "versao": "2.3.0",
+  "versao": "2.4.0",
   "data": "2026-12-29",
-  "tamanho_bytes": 89000296,
+  "tamanho_bytes": 89014275,
   "novidades": [
-    "Capa do vídeo refeita: 52 modelos novos profissionais, além dos 13 que já existiam",
-    "A capa se reorganiza sozinha para deitado, em pé, quadrado, feed e tamanho personalizado, sem esticar o rosto",
-    "Clique em qualquer parte da capa para mover, aumentar ou girar; abas Texto, Estilo, Elementos e Formato",
-    "O Mzinho sugere 3 capas pelo assunto do vídeo, já no formato certo"
+    "Alugar placa de vídeo na nuvem com um clique: o programa procura, aluga no Vast.ai, prepara e avisa quando ficar pronta",
+    "Com a placa pronta, o M Creations já gera fotos e vídeos nela sozinho",
+    "Desliga e destrói a placa quando você para de gerar. Se o computador apagar, ela se destrói sozinha em 20 minutos",
+    "Você sempre vê o preço por hora e o seu saldo antes de alugar"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.3.0.msu",
-  "sha256": "040e1c9378639b887966a68ff48b252d79c9465de5962c6c674721dbdb64b385"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.4.0.msu",
+  "sha256": "5498b6176d010d1321dcd9ab2aa6346423ba5c1d190b90e735b259cbbe6add1a"
 }
