@@ -1,12 +1,10 @@
 {
-  "versao": "2.8.0",
+  "versao": "2.8.1",
   "data": "2026-12-30",
-  "tamanho_bytes": 91103084,
+  "tamanho_bytes": 91103903,
   "novidades": [
-    "Robô do VeoForge: a extensão faz tudo no site com os créditos da sua conta. Coloca texto, foto e formato, confere o preço, gera, baixa e sobe no programa",
-    "História no automático agora funciona pelo site, sem chave. A cena nova começa do último quadro da anterior",
-    "Corrigido: a chave de API do VeoForge é um saldo separado e não usa os créditos que você já tem"
+    "Os créditos do VeoForge aparecem no topo do M Creations, em todas as telas, e também em Flow, Vids e Muse"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.8.0.msu",
-  "sha256": "09e9a5d89c0042a52c9a2e8abcde33e7c9aa8cbba03596af42deb750a04fc47b"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.8.1.msu",
+  "sha256": "529860765578d52d52ca9d0e4b1b1c051d98754bbdf7019d977f32cebd8d790c"
 }
