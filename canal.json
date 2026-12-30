@@ -1,12 +1,12 @@
 {
-  "versao": "2.9.1",
+  "versao": "2.9.2",
   "data": "2026-12-30",
-  "tamanho_bytes": 91146864,
+  "tamanho_bytes": 91147770,
   "novidades": [
-    "Exportar áudio no M Sound e no M Music: 10 formatos (MP3, WAV, M4A, FLAC, OGG e outros) com qualidade baixa, média, alta e máxima",
-    "Foto de capa gravada dentro do arquivo, com título e artista",
-    "Exporta o som do vídeo inteiro, a trilha da mesa ou cada instrumento separado"
+    "Áudio do WhatsApp entra direto no editor: .opus, .ogg, .amr, .aac e outros formatos de celular",
+    "Arquivo solto na linha do tempo já fica no ponto onde você soltou",
+    "Arquivo solto em qualquer lugar do M Edit é importado"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.9.1.msu",
-  "sha256": "29496486e6dc3534f200e16fc986d99db6d4c77b3098bb6066278b598c5860be"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.9.2.msu",
+  "sha256": "fab0e102a5d87882405296ce856f7a31a0391e05195ca049973d6332aa02f3bd"
 }
