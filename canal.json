@@ -1,11 +1,13 @@
 {
-  "versao": "2.4.1",
-  "data": "2026-12-29",
-  "tamanho_bytes": 89290721,
+  "versao": "2.5.0",
+  "data": "2026-12-30",
+  "tamanho_bytes": 89890172,
   "novidades": [
-    "O editor de vídeos agora se chama M Edit, com a logo nova no menu, na abertura e no cabeçalho",
-    "Seus projetos, atalhos e ferramentas continuam iguais"
+    "Vinheta oficial na abertura do M Edit. Um clique ou tecla pula, e dá para desligar na engrenagem",
+    "Exportar: Ultra HD com IA, com Visualizar para comparar antes e depois",
+    "Exportar: HDR inteligente, taxa de bits de 5 a 100 Mbps e GIF",
+    "Tamanho estimado do arquivo e botão para cancelar a exportação"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.4.1.msu",
-  "sha256": "9b4717ba39d960257140143abd64f9c4bae87faa1d84128865cf6786f24cb26c"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.5.0.msu",
+  "sha256": "396f6c63f586647da82be4a96615f6ae5b80d402d3bbe5b802f915985c59ce8f"
 }
