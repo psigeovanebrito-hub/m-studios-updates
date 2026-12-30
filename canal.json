@@ -1,12 +1,12 @@
 {
-  "versao": "2.6.0",
+  "versao": "2.7.0",
   "data": "2026-12-30",
-  "tamanho_bytes": 89920925,
+  "tamanho_bytes": 91092026,
   "novidades": [
-    "Tela nova VeoForge no M Creations: peça por texto ou voz, veja gerando e receba o resultado dentro do programa, com os créditos da sua conta",
-    "História no automático: o Mzinho escreve as cenas, monta a Bíblia, gera cada vídeo, confere um por um e refaz o que sair errado, até o limite de créditos que você autorizar",
-    "Extensão nova, agora também para o site do VeoForge"
+    "O MPhotos agora se chama M Art, com logo e ícone novos",
+    "Vinheta de abertura do M Art: toca ao entrar, com o programa carregando por trás. Um clique pula",
+    "Suas fotos, projetos, presets e histórico continuam iguais"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.6.0.msu",
-  "sha256": "74dc96141c853a5ce2f42a74dab31b74915cda6a2df5f73dd99259045006e709"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-2.7.0.msu",
+  "sha256": "140157704b22f6559901a2fd970211d6e3fe41c0b129e230c551b0601214b265"
 }
