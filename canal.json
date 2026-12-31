@@ -1,12 +1,11 @@
 {
-  "versao": "3.6.4",
+  "versao": "3.6.5",
   "data": "2026-12-31",
-  "tamanho_bytes": 92554854,
+  "tamanho_bytes": 92555179,
   "novidades": [
-    "M do Mzinho com recorte perfeito, sem nenhum preto na borda",
-    "Os dois círculos continuam em movimento, com o brilho correndo em sentidos contrários",
-    "Revisão geral de botões no vídeo, som, fotos e conexões"
+    "Dublagem mais colada na boca: o programa faz várias leituras de cada frase e fica com a que encaixa melhor",
+    "A voz nova cala quando a boca para e quase não toca com a boca parada"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.4.msu",
-  "sha256": "41be2a1d9233d77768a5302f4f5dcfb3e3069dc158b6933c2080667d5cdbeb6a"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.5.msu",
+  "sha256": "8057ea08a06d33290b076aa762d6857e8bba4c2e7336a60afde22a76c4132034"
 }
