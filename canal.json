@@ -1,11 +1,11 @@
 {
-  "versao": "3.14.0",
+  "versao": "3.14.1",
   "data": "2026-12-31",
-  "tamanho_bytes": 97125786,
+  "tamanho_bytes": 97125801,
   "novidades": [
-    "O programa agora se chama MTech Creator, com a logo, o ícone e a abertura novos",
-    "Seus projetos, configurações e contas continuam iguais. O atalho antigo é trocado pelo novo sozinho"
+    "MTech Creator: o nome certo na barra de tarefas já na tela de entrada",
+    "O programa agora se chama MTech Creator, com a logo, o ícone e a abertura novos. Seus projetos continuam iguais"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.14.0.msu",
-  "sha256": "30317f7f708ed66744fefc59b29d9963780495ace67626e444352acc266dd97e"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.14.1.msu",
+  "sha256": "51cf6636ef673da913bc1136e59af94a5ca8f5e74ea27b9e54fbbaccaf1d5fc3"
 }
