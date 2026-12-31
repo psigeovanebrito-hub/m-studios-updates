@@ -1,11 +1,11 @@
 {
-  "versao": "3.1.0",
+  "versao": "3.1.1",
   "data": "2026-12-30",
-  "tamanho_bytes": 92135539,
+  "tamanho_bytes": 92136745,
   "novidades": [
-    "Conexões com IA: trabalhe no M Studios e no M Edit pelo Claude ou pelo ChatGPT, usando o endereço do site. Você escolhe o que a IA pode fazer",
-    "Tudo o que a IA muda fica registrado, e o que publica, gasta ou apaga mostra a prévia antes"
+    "M Edit separado: ficam só o M Edit, o M Sound e o M Art. O M Creations e as outras partes continuam no M Studios",
+    "O endereço para conectar o Claude e o ChatGPT aparece direto em IAs e Conexões"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.1.0.msu",
-  "sha256": "d1d8d6074a9108e57440d9ec1b995914622e5c7bf28cd63edbbaa4195a314fae"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.1.1.msu",
+  "sha256": "73c64074a19496367d7f0194d1af1d140d567684921d8db91142c1a192737873"
 }
