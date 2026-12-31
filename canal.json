@@ -1,13 +1,11 @@
 {
-  "versao": "3.10.0",
+  "versao": "3.11.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92685695,
+  "tamanho_bytes": 92718225,
   "novidades": [
-    "M Downloader: cole um link e o programa mostra o que é, a licença e as versões que dá para baixar",
-    "Baixa de links diretos, Google Drive, Dropbox, Wikimedia Commons, Internet Archive e do seu Vimeo, com fila, pausa e retomada",
-    "Converte para MP4, MOV, MKV, WebM, AVI, MP3, WAV, FLAC, AAC, M4A e OGG, e diz antes se perde qualidade",
-    "O arquivo baixado é conferido e vai para a galeria, a linha do tempo ou um projeto novo"
+    "M Post: poste e agende foto, vídeo e texto no Facebook e no Instagram pelo caminho oficial, com fila, travas e conferência",
+    "Central de Postagem: conecte pela tela oficial, teste e desconecte. As autorizações ficam no cofre do Windows"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.10.0.msu",
-  "sha256": "80fa8118f567368f0dd155ae5cf70b0b6b103104c953bb212733f1a09f498597"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.11.0.msu",
+  "sha256": "88f5a8e94b84bb054aa362ddeefa36140045f706423fef616c2a5ffd809c8b2d"
 }
