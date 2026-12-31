@@ -1,13 +1,11 @@
 {
-  "versao": "3.12.0",
+  "versao": "3.12.1",
   "data": "2026-12-31",
-  "tamanho_bytes": 92726692,
+  "tamanho_bytes": 92726704,
   "novidades": [
-    "Minhas contas, no M Downloader: conecte o Facebook e o Instagram pela tela oficial e baixe os seus próprios vídeos",
-    "Vídeo original, 1080p, 720p, 480p e 360p, ou MP3 em qualidade alta, média e baixa",
-    "Pasta Downloads vigiada: o vídeo que você baixa do YouTube ou do TikTok entra sozinho na galeria",
-    "Correção: a tela do M Post podia não abrir quando o programa carregava muito rápido"
+    "Correção: ao ligar a pasta Downloads em Minhas contas, o vídeo novo aparece na galeria na hora",
+    "Minhas contas: conecte o Facebook e o Instagram pela tela oficial e baixe os seus próprios vídeos, do 1080p ao 360p, ou em MP3"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.12.0.msu",
-  "sha256": "c3e3934b2d41e3e21a51c41374a0abace33ad8baaaec49ca63669293f3e67975"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.12.1.msu",
+  "sha256": "57cb552cefa00bdff410be8e18ef43064668e2b075eddef61ad0f44035e2621e"
 }
