@@ -1,15 +1,15 @@
 {
-  "versao": "3.3.0",
+  "versao": "3.4.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92295655,
+  "tamanho_bytes": 92342033,
   "novidades": [
-    "Edição de precisão no M Edit: aparar puxando o resto, mover o corte, mudar o trecho sem mover o clipe e lâmina",
-    "Grupos de clipes, som ligado à imagem e seleção arrastando uma caixa",
-    "Escolher só um trecho da mídia e inserir, sobrescrever, tirar ou extrair",
-    "Multicâmera ao vivo com até 9 câmeras, sincronizadas pelo som ou pelo relógio da câmera",
-    "Marcadores com nome que ficam salvos, teclas J K L e tempo digitado",
-    "Painel de arquivos e prévia leve"
+    "Cor profissional: rodas, curvas livres, curvas por matiz, correção só numa cor, na pele ou dentro de uma forma que segue o objeto",
+    "Gráficos de cor ao vivo, igualar a cor entre clipes, visuais guardados e camada de ajuste",
+    "Texto da fala: apague palavras e o vídeo é cortado junto",
+    "Limpar pausas, hesitações e repetições de uma vez",
+    "Revisão inteligente com conserto em um clique e conferência antes de exportar",
+    "Mzinho entende mais jeitos de pedir, junta pedidos, mostra o que mudou e desfaz"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.3.0.msu",
-  "sha256": "24d6c7a1959e2137f8f9091750fa5a8b38af569d706d43188092e1c1a57ffb91"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.4.0.msu",
+  "sha256": "17e8d85c366264cbbf68b7a070c8cc05b2e037d5788a9560caaba72f59570241"
 }
