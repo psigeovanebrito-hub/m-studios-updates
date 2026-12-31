@@ -1,13 +1,13 @@
 {
-  "versao": "3.8.0",
+  "versao": "3.9.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92623826,
+  "tamanho_bytes": 92655059,
   "novidades": [
-    "Central única de exportação: vídeo, áudio, os dois juntos ou faixas separadas, na mesma janela",
-    "Novos formatos MKV, WebM e AVI, com H.265, AV1, VP9, ProRes e fundo transparente",
-    "Capa do vídeo e do áudio: do computador, da galeria ou de um quadro do vídeo, enquadrada na hora",
-    "Mostra etapa, tempo que falta e só diz pronto depois de abrir e conferir o arquivo"
+    "M Render: coloque muitos projetos na fila e o programa exporta tudo sozinho, um atrás do outro",
+    "Diga ao Mzinho: renderize todos os vídeos que editei hoje. Ele acha os projetos, mostra a lista e pergunta",
+    "Agendar para a noite, pausar de verdade, mudar a ordem, repetir os que deram erro e continuar depois de fechar o programa",
+    "Todo projeto novo já nasce com nome, e arquivo exportado nunca apaga o anterior"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.8.0.msu",
-  "sha256": "6259e24b356c158699a55617719a75fd0eafe2b9c1d7ba5153b631f5c6275c2f"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.9.0.msu",
+  "sha256": "557ddebea5733bb9e8f3c29e65c9e4f0d7529d6a0e3e8374f079db83a50457e6"
 }
