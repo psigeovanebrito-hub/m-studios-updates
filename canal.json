@@ -1,11 +1,13 @@
 {
-  "versao": "3.11.0",
+  "versao": "3.12.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92718225,
+  "tamanho_bytes": 92726692,
   "novidades": [
-    "M Post: poste e agende foto, vídeo e texto no Facebook e no Instagram pelo caminho oficial, com fila, travas e conferência",
-    "Central de Postagem: conecte pela tela oficial, teste e desconecte. As autorizações ficam no cofre do Windows"
+    "Minhas contas, no M Downloader: conecte o Facebook e o Instagram pela tela oficial e baixe os seus próprios vídeos",
+    "Vídeo original, 1080p, 720p, 480p e 360p, ou MP3 em qualidade alta, média e baixa",
+    "Pasta Downloads vigiada: o vídeo que você baixa do YouTube ou do TikTok entra sozinho na galeria",
+    "Correção: a tela do M Post podia não abrir quando o programa carregava muito rápido"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.11.0.msu",
-  "sha256": "88f5a8e94b84bb054aa362ddeefa36140045f706423fef616c2a5ffd809c8b2d"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.12.0.msu",
+  "sha256": "c3e3934b2d41e3e21a51c41374a0abace33ad8baaaec49ca63669293f3e67975"
 }
