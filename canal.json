@@ -1,12 +1,11 @@
 {
-  "versao": "3.16.0",
+  "versao": "3.16.1",
   "data": "2026-12-31",
-  "tamanho_bytes": 97171830,
+  "tamanho_bytes": 97172066,
   "novidades": [
-    "YouTube e TikTok no M Post: conecte, escolha quem pode ver, poste e agende",
-    "Marca de IA no YouTube, no TikTok e no Instagram",
-    "Botão para apagar os dados de cada conta conectada"
+    "O aviso de atualização agora aparece em qualquer tela do programa",
+    "Em Configurações, Procurar atualização já baixa e mostra o botão de aplicar"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.0.msu",
-  "sha256": "f92de8336a15e67cb513a4c14923d88012eb4a2e3bc78c517703b86f97dd9148"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.1.msu",
+  "sha256": "c08f181874d8ed36b76e6d3409960e5b3300ff49e8ce7c5d4143e7ee62b6996c"
 }
