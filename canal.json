@@ -1,13 +1,13 @@
 {
-  "versao": "3.7.0",
+  "versao": "3.8.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92603231,
+  "tamanho_bytes": 92623826,
   "novidades": [
-    "Edição Inteligente: o vídeo horizontal vira vertical seguindo as pessoas, com tela dividida, todos juntos ou só quem fala",
-    "Direção de áudio: separa vozes da música e coloca trilha nos intervalos entre as falas",
-    "Metadados: veja, remova e crie os dados do arquivo, sem mudar o original",
-    "Mzinho faz tudo isso num pedido só, com prévia para aprovar"
+    "Central única de exportação: vídeo, áudio, os dois juntos ou faixas separadas, na mesma janela",
+    "Novos formatos MKV, WebM e AVI, com H.265, AV1, VP9, ProRes e fundo transparente",
+    "Capa do vídeo e do áudio: do computador, da galeria ou de um quadro do vídeo, enquadrada na hora",
+    "Mostra etapa, tempo que falta e só diz pronto depois de abrir e conferir o arquivo"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.7.0.msu",
-  "sha256": "d27eadcaba041313d5a5a69d8d013bcc0b4f46fbcf5f1ed3ed940c045a25a6c3"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.8.0.msu",
+  "sha256": "6259e24b356c158699a55617719a75fd0eafe2b9c1d7ba5153b631f5c6275c2f"
 }
