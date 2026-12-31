@@ -1,11 +1,13 @@
 {
-  "versao": "3.6.5",
+  "versao": "3.7.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92555179,
+  "tamanho_bytes": 92603231,
   "novidades": [
-    "Dublagem mais colada na boca: o programa faz várias leituras de cada frase e fica com a que encaixa melhor",
-    "A voz nova cala quando a boca para e quase não toca com a boca parada"
+    "Edição Inteligente: o vídeo horizontal vira vertical seguindo as pessoas, com tela dividida, todos juntos ou só quem fala",
+    "Direção de áudio: separa vozes da música e coloca trilha nos intervalos entre as falas",
+    "Metadados: veja, remova e crie os dados do arquivo, sem mudar o original",
+    "Mzinho faz tudo isso num pedido só, com prévia para aprovar"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.5.msu",
-  "sha256": "8057ea08a06d33290b076aa762d6857e8bba4c2e7336a60afde22a76c4132034"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.7.0.msu",
+  "sha256": "d27eadcaba041313d5a5a69d8d013bcc0b4f46fbcf5f1ed3ed940c045a25a6c3"
 }
