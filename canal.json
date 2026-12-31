@@ -1,11 +1,17 @@
 {
-  "versao": "3.1.1",
+  "versao": "3.2.0",
   "data": "2026-12-30",
-  "tamanho_bytes": 92136745,
+  "tamanho_bytes": 92275544,
   "novidades": [
-    "M Edit separado: ficam só o M Edit, o M Sound e o M Art. O M Creations e as outras partes continuam no M Studios",
-    "O endereço para conectar o Claude e o ChatGPT aparece direto em IAs e Conexões"
+    "M Sound virou um estúdio profissional, em tela própria no menu do M Edit",
+    "21 efeitos em cadeia: equalizador paramétrico, de-esser, gate, compressor de 3 bandas, limiter, reverb e mais, na ordem que você quiser",
+    "Gravação direto na faixa, com vários microfones ao mesmo tempo",
+    "Automação desenhada na faixa, grupos, faixa travada e versões anteriores",
+    "Análise com LUFS, True Peak e espectrograma",
+    "Correção de afinação, corte de silêncios e alinhamento de gravações",
+    "Leve o som do vídeo para o estúdio e traga de volta com um clique",
+    "Criar capa na exportação e formato AAC"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.1.1.msu",
-  "sha256": "73c64074a19496367d7f0194d1af1d140d567684921d8db91142c1a192737873"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.2.0.msu",
+  "sha256": "2d314ecfeede24a5be34dd35aa4d80a0f3cc1691f3163c9b4915bc3296fb6202"
 }
