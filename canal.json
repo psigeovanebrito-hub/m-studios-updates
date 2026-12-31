@@ -1,17 +1,15 @@
 {
-  "versao": "3.2.0",
-  "data": "2026-12-30",
-  "tamanho_bytes": 92275544,
+  "versao": "3.3.0",
+  "data": "2026-12-31",
+  "tamanho_bytes": 92295655,
   "novidades": [
-    "M Sound virou um estúdio profissional, em tela própria no menu do M Edit",
-    "21 efeitos em cadeia: equalizador paramétrico, de-esser, gate, compressor de 3 bandas, limiter, reverb e mais, na ordem que você quiser",
-    "Gravação direto na faixa, com vários microfones ao mesmo tempo",
-    "Automação desenhada na faixa, grupos, faixa travada e versões anteriores",
-    "Análise com LUFS, True Peak e espectrograma",
-    "Correção de afinação, corte de silêncios e alinhamento de gravações",
-    "Leve o som do vídeo para o estúdio e traga de volta com um clique",
-    "Criar capa na exportação e formato AAC"
+    "Edição de precisão no M Edit: aparar puxando o resto, mover o corte, mudar o trecho sem mover o clipe e lâmina",
+    "Grupos de clipes, som ligado à imagem e seleção arrastando uma caixa",
+    "Escolher só um trecho da mídia e inserir, sobrescrever, tirar ou extrair",
+    "Multicâmera ao vivo com até 9 câmeras, sincronizadas pelo som ou pelo relógio da câmera",
+    "Marcadores com nome que ficam salvos, teclas J K L e tempo digitado",
+    "Painel de arquivos e prévia leve"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.2.0.msu",
-  "sha256": "2d314ecfeede24a5be34dd35aa4d80a0f3cc1691f3163c9b4915bc3296fb6202"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.3.0.msu",
+  "sha256": "24d6c7a1959e2137f8f9091750fa5a8b38af569d706d43188092e1c1a57ffb91"
 }
