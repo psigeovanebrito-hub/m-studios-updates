@@ -1,11 +1,11 @@
 {
-  "versao": "3.12.1",
+  "versao": "3.13.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92726704,
+  "tamanho_bytes": 94044925,
   "novidades": [
-    "Correção: ao ligar a pasta Downloads em Minhas contas, o vídeo novo aparece na galeria na hora",
-    "Minhas contas: conecte o Facebook e o Instagram pela tela oficial e baixe os seus próprios vídeos, do 1080p ao 360p, ou em MP3"
+    "O M Edit agora se chama M Creator, com a logo nova e o ícone do M com o play",
+    "Seus projetos, configurações e atalhos continuam: o atalho antigo é trocado pelo novo sozinho"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.12.1.msu",
-  "sha256": "57cb552cefa00bdff410be8e18ef43064668e2b075eddef61ad0f44035e2621e"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.13.0.msu",
+  "sha256": "7686ce097afa3c1c7c1fa54b7e58397a1ddf8f27ecafef8805cb7158a81186a8"
 }
