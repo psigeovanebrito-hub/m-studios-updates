@@ -1,13 +1,13 @@
 {
-  "versao": "3.6.2",
+  "versao": "3.6.3",
   "data": "2026-12-31",
-  "tamanho_bytes": 92471675,
+  "tamanho_bytes": 92554145,
   "novidades": [
-    "Dublagem no ritmo da boca: a fala nova entra, pausa e termina junto com a pessoa do vídeo",
-    "Dublar com um clique só, sem etapa escondida, e o programa mostra a nota de sincronia",
-    "Tradução escolhida também pelo tamanho, para caber no tempo da fala",
-    "Mzinho menor, com botão de minimizar bem visível e tecla Esc"
+    "Novo Mzinho: o M dourado animado, sem fundo, que você arrasta para onde quiser",
+    "Clique no M para conversar: ele edita, limpa a voz, explica as ferramentas e mostra o andamento",
+    "Conversas anteriores, desfazer pelo painel e aviso claro de modo local ou IA conectada",
+    "Só usa a IA conectada depois do seu sim"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.2.msu",
-  "sha256": "e42a07581c77f090849a1ed4dd070c8d4fba3d122e15798292781da01e1dd1be"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.3.msu",
+  "sha256": "1358c82177c2e75b44a04195748b392ca8449105e5c4a75325854b90105f41aa"
 }
