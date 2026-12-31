@@ -1,15 +1,15 @@
 {
-  "versao": "3.4.0",
+  "versao": "3.5.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92342033,
+  "tamanho_bytes": 92354693,
   "novidades": [
-    "Cor profissional: rodas, curvas livres, curvas por matiz, correção só numa cor, na pele ou dentro de uma forma que segue o objeto",
-    "Gráficos de cor ao vivo, igualar a cor entre clipes, visuais guardados e camada de ajuste",
-    "Texto da fala: apague palavras e o vídeo é cortado junto",
-    "Limpar pausas, hesitações e repetições de uma vez",
-    "Revisão inteligente com conserto em um clique e conferência antes de exportar",
-    "Mzinho entende mais jeitos de pedir, junta pedidos, mostra o que mudou e desfaz"
+    "Versões ligadas: crie a vertical, a curta ou a de outro idioma e traga depois só o que mudou no principal",
+    "Enquadramento pelo rosto ao mudar de formato",
+    "Comparar versões lado a lado ou com cortina",
+    "Guardar um projeto como modelo e usar com outros vídeos",
+    "Modo Simples e modo Profissional",
+    "Ritmo suave nos pontos de animação"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.4.0.msu",
-  "sha256": "17e8d85c366264cbbf68b7a070c8cc05b2e037d5788a9560caaba72f59570241"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.5.0.msu",
+  "sha256": "aa886625325dc2e23c9b29f73111acb4f824ccc23e08aff8568440f47b4e1d45"
 }
