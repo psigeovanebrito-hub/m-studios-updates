@@ -1,13 +1,14 @@
 {
-  "versao": "3.6.0",
+  "versao": "3.6.1",
   "data": "2026-12-31",
-  "tamanho_bytes": 92463275,
+  "tamanho_bytes": 92467299,
   "novidades": [
-    "Dez idiomas: português, inglês, espanhol, francês, russo, indonésio, chinês, hindi, bengali e árabe",
-    "Escolha o idioma na entrada, no instalador ou em Configurações",
-    "O Mzinho entende os pedidos principais nesses idiomas",
-    "Revisão de todos os botões: corrigidos Novo projeto e os ajustes de atualização"
+    "Projeto novo agora abre sempre vazio, no vídeo, no áudio e na foto. O anterior continua salvo",
+    "A galeria é de cada projeto: projeto novo começa sem arquivos",
+    "Dá para usar um arquivo de outro projeto quando quiser",
+    "Conectar o Claude ou o ChatGPT pelo site, sem chave, com os botões na frente",
+    "Só o M com o play no canto, e o menu não encavala mais em telas baixas"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.0.msu",
-  "sha256": "7150cb727ec49b9ad25924897ae88f53c555dad019c99387b9b2d6b14fba834c"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.1.msu",
+  "sha256": "9e9c08ac79a562e92a7bba4de24be75879baa241c7c573184a37990cd16910b3"
 }
