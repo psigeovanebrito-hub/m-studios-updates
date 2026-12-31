@@ -1,11 +1,13 @@
 {
-  "versao": "3.14.1",
+  "versao": "3.15.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 97125801,
+  "tamanho_bytes": 97156292,
   "novidades": [
-    "MTech Creator: o nome certo na barra de tarefas já na tela de entrada",
-    "O programa agora se chama MTech Creator, com a logo, o ícone e a abertura novos. Seus projetos continuam iguais"
+    "Títulos automáticos: o vídeo já sai com o nome certo, e você renomeia sem renderizar de novo",
+    "Divida um vídeo em partes ou episódios, com cartão de continuação",
+    "M Post dentro do MTech Creator, com histórico, contagem e marca de IA no Instagram",
+    "Vídeos e fotos grátis do Pexels e do Pixabay dentro do programa"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.14.1.msu",
-  "sha256": "51cf6636ef673da913bc1136e59af94a5ca8f5e74ea27b9e54fbbaccaf1d5fc3"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.15.0.msu",
+  "sha256": "b03ccbdb9257a46461b89846f6ec7974702660baaebeb7fbda31447f3b32226a"
 }
