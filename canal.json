@@ -1,15 +1,13 @@
 {
-  "versao": "3.5.0",
+  "versao": "3.6.0",
   "data": "2026-12-31",
-  "tamanho_bytes": 92354693,
+  "tamanho_bytes": 92463275,
   "novidades": [
-    "Versões ligadas: crie a vertical, a curta ou a de outro idioma e traga depois só o que mudou no principal",
-    "Enquadramento pelo rosto ao mudar de formato",
-    "Comparar versões lado a lado ou com cortina",
-    "Guardar um projeto como modelo e usar com outros vídeos",
-    "Modo Simples e modo Profissional",
-    "Ritmo suave nos pontos de animação"
+    "Dez idiomas: português, inglês, espanhol, francês, russo, indonésio, chinês, hindi, bengali e árabe",
+    "Escolha o idioma na entrada, no instalador ou em Configurações",
+    "O Mzinho entende os pedidos principais nesses idiomas",
+    "Revisão de todos os botões: corrigidos Novo projeto e os ajustes de atualização"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.5.0.msu",
-  "sha256": "aa886625325dc2e23c9b29f73111acb4f824ccc23e08aff8568440f47b4e1d45"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.6.0.msu",
+  "sha256": "7150cb727ec49b9ad25924897ae88f53c555dad019c99387b9b2d6b14fba834c"
 }
