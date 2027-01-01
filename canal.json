@@ -1,12 +1,10 @@
 {
-  "versao": "3.16.5",
+  "versao": "3.16.6",
   "data": "2027-01-01",
-  "tamanho_bytes": 99848912,
+  "tamanho_bytes": 99849149,
   "novidades": [
-    "Volume em escala no clipe, na faixa e no preview: aos poucos, de 0 a 400%",
-    "Dublagem descobre quem fala: homem com voz de homem, mulher com voz de mulher, e melhor encaixe no tempo",
-    "Conectar sua IA pelo site direto na tela inicial do M Studios"
+    "Ligar o computador ao site termina sozinho, mesmo com a janela minimizada ou em outra tela"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.5.msu",
-  "sha256": "925d2ce2bf6bf35b8dcf7417ed81d58270fec0aa9b5009a0c9fccd500274c492"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.6.msu",
+  "sha256": "4a94b3c0a2ba8cd863196d4f90a31d5fbb68826bb6b28e4a6bde54aed22c6f00"
 }
