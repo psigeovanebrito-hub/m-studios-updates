@@ -1,11 +1,12 @@
 {
-  "versao": "3.16.1",
+  "versao": "3.16.2",
   "data": "2026-12-31",
-  "tamanho_bytes": 97172066,
+  "tamanho_bytes": 97173480,
   "novidades": [
-    "O aviso de atualização agora aparece em qualquer tela do programa",
-    "Em Configurações, Procurar atualização já baixa e mostra o botão de aplicar"
+    "MP3 à vista: botão Só o áudio (MP3) no editor e Exportar em MP3 no M Sound",
+    "Projeto vazio não é mais salvo, e as faixas só aparecem quando você adiciona algo",
+    "Assistente só no M dourado, com os atalhos dentro dele, e linha do tempo maior"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.1.msu",
-  "sha256": "c08f181874d8ed36b76e6d3409960e5b3300ff49e8ce7c5d4143e7ee62b6996c"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.2.msu",
+  "sha256": "12d258411abce5bbf7539e27d3ed2c693ff1e5efe7757e3beda9e3379a441762"
 }
