@@ -1,12 +1,12 @@
 {
-  "versao": "3.16.3",
+  "versao": "3.16.4",
   "data": "2026-12-31",
-  "tamanho_bytes": 97172453,
+  "tamanho_bytes": 97194362,
   "novidades": [
-    "Um botão só de Exportar, no alto, ao lado de Projeto: abre a tela completa para vídeo ou áudio",
-    "O andamento aparece no próprio botão, e no fim ele mostra o arquivo pronto",
-    "Linha do tempo ocupa a largura toda"
+    "O assistente agora se chama MStart, no M Studios e no MTech Creator",
+    "Atualização com lugar fixo: na caixinha de presente e em Configurações. Só atualiza quando você clica",
+    "O quadro dos planos não cobre mais o menu"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.3.msu",
-  "sha256": "30907a0e399858f539c473dfb967cbe930a6c3e15c6724c73883c046c7ba22ae"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.4.msu",
+  "sha256": "3b81171b07b2614267bf3a93d5f370a3e22e3e6b7f4d8f063ccef7ebb24887ca"
 }
