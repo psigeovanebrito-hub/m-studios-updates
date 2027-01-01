@@ -1,10 +1,13 @@
 {
-  "versao": "3.16.6",
+  "versao": "3.17.0",
   "data": "2027-01-01",
-  "tamanho_bytes": 99849149,
+  "tamanho_bytes": 99858524,
   "novidades": [
-    "Ligar o computador ao site termina sozinho, mesmo com a janela minimizada ou em outra tela"
+    "Botão Navegador no M Creations: um clique abre VeoForge, Flow, Vids, Muse ou Gemini",
+    "O Claude e outras IAs conectadas agora veem a extensão do VeoForge, clonam um vídeo, geram e refazem cenas, sempre mostrando os créditos antes",
+    "O M do MStart não cobre mais o botão de gerar",
+    "Quando o VeoForge recusa um pedido, os créditos não contam mais como gastos"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.6.msu",
-  "sha256": "4a94b3c0a2ba8cd863196d4f90a31d5fbb68826bb6b28e4a6bde54aed22c6f00"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.17.0.msu",
+  "sha256": "572265687ef5d17fb01d6acdbadff63c86bc59f245f908a097b9d0b1617b3868"
 }
