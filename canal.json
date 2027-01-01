@@ -1,12 +1,12 @@
 {
-  "versao": "3.16.4",
-  "data": "2026-12-31",
-  "tamanho_bytes": 97194362,
+  "versao": "3.16.5",
+  "data": "2027-01-01",
+  "tamanho_bytes": 99848912,
   "novidades": [
-    "O assistente agora se chama MStart, no M Studios e no MTech Creator",
-    "Atualização com lugar fixo: na caixinha de presente e em Configurações. Só atualiza quando você clica",
-    "O quadro dos planos não cobre mais o menu"
+    "Volume em escala no clipe, na faixa e no preview: aos poucos, de 0 a 400%",
+    "Dublagem descobre quem fala: homem com voz de homem, mulher com voz de mulher, e melhor encaixe no tempo",
+    "Conectar sua IA pelo site direto na tela inicial do M Studios"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.4.msu",
-  "sha256": "3b81171b07b2614267bf3a93d5f370a3e22e3e6b7f4d8f063ccef7ebb24887ca"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.5.msu",
+  "sha256": "925d2ce2bf6bf35b8dcf7417ed81d58270fec0aa9b5009a0c9fccd500274c492"
 }
