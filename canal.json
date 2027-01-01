@@ -1,12 +1,12 @@
 {
-  "versao": "3.16.2",
+  "versao": "3.16.3",
   "data": "2026-12-31",
-  "tamanho_bytes": 97173480,
+  "tamanho_bytes": 97172453,
   "novidades": [
-    "MP3 à vista: botão Só o áudio (MP3) no editor e Exportar em MP3 no M Sound",
-    "Projeto vazio não é mais salvo, e as faixas só aparecem quando você adiciona algo",
-    "Assistente só no M dourado, com os atalhos dentro dele, e linha do tempo maior"
+    "Um botão só de Exportar, no alto, ao lado de Projeto: abre a tela completa para vídeo ou áudio",
+    "O andamento aparece no próprio botão, e no fim ele mostra o arquivo pronto",
+    "Linha do tempo ocupa a largura toda"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.2.msu",
-  "sha256": "12d258411abce5bbf7539e27d3ed2c693ff1e5efe7757e3beda9e3379a441762"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.16.3.msu",
+  "sha256": "30907a0e399858f539c473dfb967cbe930a6c3e15c6724c73883c046c7ba22ae"
 }
