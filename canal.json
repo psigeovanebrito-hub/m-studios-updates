@@ -1,13 +1,13 @@
 {
-  "versao": "3.18.0",
-  "data": "2027-01-01",
-  "tamanho_bytes": 99894108,
+  "versao": "3.18.1",
+  "data": "2027-01-02",
+  "tamanho_bytes": 99895847,
   "novidades": [
-    "Dublagem com a mesma voz em 23 idiomas: mais 17, como japonês, chinês, russo, árabe e holandês",
-    "Tradução no próprio computador para os 23 idiomas",
-    "Legendas em japonês, chinês, coreano, grego e russo saem certas no vídeo exportado",
-    "Quem fala menos de 1 segundo não derruba mais a dublagem"
+    "Dublagem mais sincronizada: a voz nova começa e termina mais junto com a boca",
+    "Em conversas curtas, a mesma pessoa não vira mais duas",
+    "Aviso quando uma frase ficou curta demais para o movimento da boca",
+    "As traduções alternativas ficaram mais fiéis"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.18.0.msu",
-  "sha256": "d647c0b76a4917440de0b5b4a2c54aa117b3b80f9ff14f8f421ce65367c0bdcd"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.18.1.msu",
+  "sha256": "7d866ce506845f39d23e4680afe10db8e421080324442fd80a6b923c50972cfc"
 }
