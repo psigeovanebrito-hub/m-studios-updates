@@ -1,10 +1,13 @@
 {
-  "versao": "3.17.1",
+  "versao": "3.18.0",
   "data": "2027-01-01",
-  "tamanho_bytes": 99858745,
+  "tamanho_bytes": 99894108,
   "novidades": [
-    "Corrigido: o Google recusava o login quando o site abria na janela de instalação da extensão"
+    "Dublagem com a mesma voz em 23 idiomas: mais 17, como japonês, chinês, russo, árabe e holandês",
+    "Tradução no próprio computador para os 23 idiomas",
+    "Legendas em japonês, chinês, coreano, grego e russo saem certas no vídeo exportado",
+    "Quem fala menos de 1 segundo não derruba mais a dublagem"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.17.1.msu",
-  "sha256": "ed8ea169d709075f62ac88956c6e6bb5256807933d1fc174db95bf63920f92e5"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.18.0.msu",
+  "sha256": "d647c0b76a4917440de0b5b4a2c54aa117b3b80f9ff14f8f421ce65367c0bdcd"
 }
