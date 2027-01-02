@@ -1,13 +1,12 @@
 {
-  "versao": "3.18.1",
+  "versao": "3.18.2",
   "data": "2027-01-02",
-  "tamanho_bytes": 99895847,
+  "tamanho_bytes": 99896208,
   "novidades": [
+    "Mais leve: o entendedor de fala sai da memória depois de 5 minutos parado e libera perto de 800 MB",
     "Dublagem mais sincronizada: a voz nova começa e termina mais junto com a boca",
-    "Em conversas curtas, a mesma pessoa não vira mais duas",
-    "Aviso quando uma frase ficou curta demais para o movimento da boca",
-    "As traduções alternativas ficaram mais fiéis"
+    "Em conversas curtas, a mesma pessoa não vira mais duas"
   ],
-  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.18.1.msu",
-  "sha256": "7d866ce506845f39d23e4680afe10db8e421080324442fd80a6b923c50972cfc"
+  "url_pacote": "https://raw.githubusercontent.com/psigeovanebrito-hub/m-studios-updates/main/MStudios-3.18.2.msu",
+  "sha256": "125172270652a6bd754c858317c63b14c9c8499d3b68f9c6e20d360c18ae9e82"
 }
